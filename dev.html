@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+        <title>Web apps and WhatsApp AI agents | Adebanjo Ogunseye</title>
+        <meta name="description" content="JavaScript and Supabase builds and WhatsApp AI agents for Nigerian businesses. Live projects and GitHub.">
+        <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2a3a'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' font-family='sans-serif' font-weight='700' fill='%23f2b632'%3EA%3C/text%3E%3C/svg%3E">
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="WhatsApp AI agents for Nigerian businesses">
+        <meta property="og:description" content="An agent that answers customers, takes orders and keeps records on WhatsApp.">
+        <!-- REPLACE YOUR-DOMAIN.com with your real domain: social platforms need an absolute URL -->
+         <meta property="og:image" content="https://YOUR-DOMAIN.com/img/og-dev.jpg">
+         <meta name="twitter:card" content="summary_large_image"><!-- Analytics: paste ONE snippet here (e.g. Plausible or GA4). Button clicks are already reported by site.js. -->
+    </head>
+<body class="dark">
+    <header class="nav">
+        <div class="wrap">
+            <a class="logo" href="index.html">Adebanjo Ogunseye</a>
+            <nav>
+                <a href="#how">How it works</a>
+                <a href="#projects">Projects</a>
+                <a class="btn wa-link" data-track="nav-demo" data-msg="dev" href="#" target="_blank" rel="noopener">Get a demo</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+    <section class="banner center" style="--bg:url(img/hero-dev.jpg)">
+        <div class="wrap">
+            <p class="tag">WhatsApp AI agents for Nigerian businesses</p>
+            <h1>Your customers already message you on WhatsApp. Let an agent reply.</h1>
+            <p class="lead">I build agents that answer product questions, take orders and keep customer records, so no enquiry waits until you are free.</p>
+            <div class="row">
+                <a class="btn wa-link" data-track="demo-hero" data-msg="dev" href="#" target="_blank" rel="noopener">Book a free demo on WhatsApp</a>
+                <a class="btn line" href="#how">See how it works</a>
+            </div>
+            <div class="chat">
+                <p class="m in">Hi, is the black size 43 in stock?</p>
+                <p class="m out">Yes, 2 left at &#8358;38,000. Reserve one for you?</p>
+                <p class="m in">Yes please</p><p class="m out">Reserved. Send your delivery address to confirm.</p>
+            </div>
+            <p class="tag" style="margin-top:10px">Example flow (illustrative).</p>
+        </div>
+    </section>
+    <section class="wrap">
+        <h2>What the agent does for your business</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Answers customers instantly</h3>
+                <div class="body">Product, price and stock questions get a reply in seconds, including at night and on weekends.</div>
+            </div>
+            <div class="card">
+                <h3>Takes the order</h3>
+                <div class="body">It collects what the customer wants and confirms it in the chat, so you are not copying orders from messages.</div>
+            </div>
+            <div class="card">
+                <h3>Keeps your records</h3>
+                <div class="body">Every customer and order is stored in one database you control, not scattered across chats.</div>
+            </div>
+        </div>
+    </section>
+    <section id="how" style="background:var(--white)">
+        <div class="wrap"><h2>How it works</h2>
+            <ol class="steps">
+                <li><b>Tell me how you sell</b><br>Your products, prices and the questions customers ask most.</li>
+                <li><b>I build and test it</b><br>The agent is set up on WhatsApp Business and tested with you.</li>
+                <li><b>You go live</b><br>You review real conversations and I adjust the replies.</li>
+            </ol>
+        </div>
+    </section>
+    <section id="projects" class="wrap">
+        <h2>Built and tested</h2>
+        <!-- Set each live link href to the real URL. Links left as "#" stay hidden. -->
+    <div class="cards">
+    <div class="card">
+        <div class="ph" style="min-height:170px">
+            <img src="img/shot-sales-agent.jpg" alt="WhatsApp Sales Agent screenshot" loading="lazy">
+        </div>
+        <h3>WhatsApp Sales Agent</h3>
+        <div class="body">
+            <span class="badge">In development</span><br>Answers product questions and takes orders for multi-shop retailers, with customer data stored in Supabase.</div>
+            <div class="links">
+                <a href="#">Demo video</a>
+                <a href="https://github.com/adeifemiogunseye89/whatsApp-Sales-Agent" target="_blank" rel="noopener">Code</a>
+            </div>
+        </div>
+    <div class="card">
+        <div class="ph" style="min-height:170px">
+            <img src="img/shot-lekki-assist.jpg" alt="Lekki Assist screenshot" loading="lazy">
+        </div>
+        <h3>Lekki Assist</h3>
+        <div class="body">
+            <span class="badge">Live</span><br>Civic information chatbot for Ibeju-Lekki on WhatsApp Business, Supabase and Claude.</div>
+            <div class="links">
+                <a href="#">Try it</a>
+                <a href="#">Code</a>
+            </div>
+        </div>
+    <div class="card">
+        <div class="ph" style="min-height:170px">
+            <img src="img/shot-clearport.jpg" alt="ClearAI Pro screenshot" loading="lazy">
+        </div><h3>ClearAI Pro</h3>
+        <div class="body">
+            <span class="badge">Public trial</span><br>Checks shipping documents for discrepancies before submission to Nigeria's Customs Single Window, to avoid demurrage.</div>
+            <div class="links"><a href="#">Live demo</a>
+                <a href="https://github.com/adeifemiogunseye89" target="_blank" rel="noopener">Code</a>
+            </div>
+        </div>
+    <div class="card">
+        <div class="ph" style="min-height:170px">
+            <img src="img/shot-reignite.jpg" alt="Reignite screenshot" loading="lazy"></div>
+            <h3>Reignite</h3>
+            <div class="body">
+                <span class="badge">Beta</span><br>AI planning platform that helps working professionals prepare for their next career stage.
+            </div>
+            <div class="links">
+                <a href="#">Live beta</a>
+                <a href="#">Code</a>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="wrap">
+        <h2>Tell me how you sell</h2>
+        <p class="lead">Message me what you sell and how customers order today. I'll show you what an agent would do for it.</p>
+        <div class="row">
+            <a class="btn wa-link" data-track="demo-footer" data-msg="dev" href="#" target="_blank" rel="noopener">Message me on WhatsApp</a>
+            <a class="btn line" data-track="email-dev" href="mailto:adebanjo.oguse@gmail.com">Email instead</a>
+        </div>
+        <p class="tag" style="margin-top:28px">Built with WhatsApp Business, Supabase and Claude. <a href="https://github.com/adeifemiogunseye89" target="_blank" rel="noopener" style="border-bottom:2px solid var(--gold)">Code on GitHub</a>
+        </p>
+    </section>
+</main>
+<footer>
+    <div class="wrap">
+        <span>&copy; 2026 Adebanjo Ogunseye, Lagos</span>
+        <a href="finishing.html">Need building finishes instead?</a>
+    </div>
+</footer>
+<a class="fab wa-link" data-track="whatsapp-float" data-msg="dev" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+<script src="site.js"></script>
+</body>
+</html>
