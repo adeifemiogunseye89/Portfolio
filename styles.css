@@ -103,8 +103,14 @@ section {
 
 .nav .btn {
   padding: 8px 16px;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.3) inset,
+    0 4px 12px rgba(0, 0, 0, 0.12);
 }
 
+.nav .btn:hover {
+  transform: translateY(-2px) scale(1.03);
+}
 .nav.top {
   background: transparent;
   border-color: transparent;
@@ -121,28 +127,60 @@ section {
 .btn {
   display: inline-block;
   padding: 14px 24px;
-  border-radius: 8px;
+  border-radius: 10px;
   font-weight: 600;
   background: var(--gold);
   color: var(--ink);
   border: 2px solid var(--gold);
-  transition: background 0.2s, color 0.2s;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.35) inset,
+    0 -2px 0 rgba(0, 0, 0, 0.12) inset,
+    0 8px 18px rgba(0, 0, 0, 0.18);
+  transform: translateY(0) scale(1);
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s ease,
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .btn:hover {
-  background: var(--ink);
-  color: var(--gold);
+  background: #ffc84a;
+  color: var(--ink);
+  border-color: #ffc84a;
+  transform: translateY(-3px) scale(1.04);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.45) inset,
+    0 -2px 0 rgba(0, 0, 0, 0.14) inset,
+    0 14px 28px rgba(0, 0, 0, 0.22);
 }
 
+.btn:active {
+  transform: translateY(-1px) scale(1.01);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.2) inset,
+    0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+/* Secondary: recessed / less prominent */
 .btn.line {
-  background: transparent;
-  color: inherit;
-  border-color: currentColor;
+  background: rgba(255, 255, 255, 0.06);
+  color: #e8efee;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.06) inset,
+    inset 0 2px 8px rgba(0, 0, 0, 0.25);
 }
 
 .btn.line:hover {
-  background: var(--ink);
-  color: var(--plaster);
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.45);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.1) inset,
+    0 10px 22px rgba(0, 0, 0, 0.2);
 }
 
 .row {
@@ -256,20 +294,24 @@ section {
   background-color: var(--ink);
   background-image: var(--bg);
   background-position: right center;
-  background-size:;
+  background-size:75% auto;
   background-repeat: no-repeat;
   --mut: #cfe0e4;
+  overflow: hidden;
 }
 
+/* Wide soft melt instead of a hard panel edge */
 .banner:before {
   content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(15, 42, 58, 0.94) 0,
-    rgba(15, 42, 58, 0.8) 42%,
-    rgba(15, 42, 58, 0.2) 100%
+    rgba(15, 42, 58, 0.96) 0%,
+    rgba(15, 42, 68, 0.9) 28%,
+    rgba(15, 42, 68, 0.55) 52%,
+    rgba(32, 42, 37, 0.18) 72%,
+    rgba(15, 42, 58, 0.05) 100%
   );
 }
 
@@ -280,14 +322,53 @@ section {
   right: 0;
   top: 0;
   height: 140px;
-  background: linear-gradient(rgba(10, 25, 35, 0.55), transparent);
+  background: linear-gradient(rgba(10, 25, 35, 0.5), transparent);
+  pointer-events: none;
 }
 
 .banner .wrap {
   position: relative;
+  z-index: 1;
   width: 100%;
   padding-top: 64px;
   padding-bottom: 64px;
+}
+
+.banner .wrap {
+  animation: heroIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes heroIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 800px) {
+  .banner:before {
+    background: rgba(15, 42, 58, 0.82);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner .wrap {
+    animation: none;
+  }
+
+  .btn,
+  .btn.line {
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .btn:hover,
+  .btn.line:hover {
+    transform: none;
+  }
 }
 
 .banner h1 {
