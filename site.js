@@ -1,5 +1,5 @@
 // ONE place for your WhatsApp number: country code + number, no "+".
-const WA = "2348000000000"; // REPLACE
+const WA = "2348065761290"; 
 const MSG = {
   finishing: "Hello Adebanjo, I visited your website and need a finishing quote.",
   dev: "Hello Adebanjo, I'd like a demo of a WhatsApp agent for my business."
