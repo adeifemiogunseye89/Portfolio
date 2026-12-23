@@ -47,13 +47,13 @@
         </div>
         <div class="thumbs">
             <button class="on" data-src="img/hero-finishing.jpg" aria-label="Show photo 1">
-                <img src="img/hero-finishing.jpg" alt="">
+            <img src="img/hero-finishing.jpg" alt="Finished interior, Lekki">
             </button>
-            <button data-src="img/hero-finishing-2.jpg" aria-label="Show photo 2">
-                <img src="img/hero-finishing-2.jpg" alt="">
+            <button data-src="img/hero-finishing.jpg" aria-label="Show photo 2">
+            <img src="img/hero-finishing.jpg" alt="Finished interior, Ajah">
             </button>
-            <button data-src="img/hero-finishing-3.jpg" aria-label="Show photo 3">
-                <img src="img/hero-finishing-3.jpg" alt="">
+            <button data-src="img/hero-finishing.jpg" aria-label="Show photo 3">
+            <img src="img/hero-finishing.jpg" alt=" Finished exterior, Ajah">
             </button>
         </div>
     </section>
@@ -206,6 +206,7 @@ const t=f(lo)+" – "+f(hi);if(o.textContent!==t){o.textContent=t;o.parentNode.c
 const m=["Hello Adebanjo, I'd like a finishing quote:","• Service: "+s[0],"• Area: "+a+" m²","• Package: "+(full?"Materials and labour":"Labour only"),"• Location: "+loc,"• Web estimate: "+t,"Can we book a site inspection?"].join("\n");
 $("wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent(m)}
 ["svc","area","scope","loc"].forEach(i=>$(i).addEventListener("input",go));go();
+$("wa").style.display = "";
 </script>
 <a class="fab wa-link" data-track="whatsapp-float" data-msg="finishing" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
 </body>
